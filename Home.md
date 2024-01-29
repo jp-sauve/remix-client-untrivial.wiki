@@ -7,3 +7,9 @@ This client is built in RemixJs, and currently handles the following functions:
   * /login
 * Password Reset
   * /reset
+* Welcome new users
+  * /welcome
+* Join a game using a short-code, redir to /game/[gameId]
+  * /join
+* Play a game
+  * /game/[gameId]
